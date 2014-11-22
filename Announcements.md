@@ -18,7 +18,7 @@ As we've all started to use React Router more and more, several issues
 started to come up for which we didn't have very good solutions. For
 example:
 
-- passing props into the top level view
+- passing props into the top level component (like app config, etc)
 - immutable "cursors" and rendering from the top when they change
 - server side rendering
 - getting asynchronous data into route handlers
