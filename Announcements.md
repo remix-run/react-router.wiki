@@ -9,7 +9,7 @@ Sometime ago the US food industry figured out it was cheaper to feed
 cows grain than grass. Unfortunately, cows aren't designed to eat grain
 and it increases the risk of E-coli. Because businesses are industrious
 and smart, they've mitigated the risk by building machines that kill the
-harmful E-coli by "cleaning" the meat with Ammonia.
+harmful E-coli by "cleaning" the meat with ammonia.
 
 Turns out, [if you just feed the cows grass, you don't have to build a
 new machine](http://www.news.cornell.edu/stories/1998/09/simple-change-cattle-diets-could-cut-e-coli-infection).
