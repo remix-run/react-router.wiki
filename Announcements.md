@@ -114,6 +114,6 @@ it('renders stuff', function() {
 
 We hope you love the new API as much as we do. If you run into problems
 as you try to upgrade, please open issues so we can document them in the
-changelog.
+upgrade guide.
 
 Thanks for using React Router and enjoy the grass :D
