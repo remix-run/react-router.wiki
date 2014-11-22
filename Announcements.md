@@ -7,7 +7,7 @@ Feed the cows grass.
 
 Sometime ago the US food industry figured out it was cheaper to feed
 cows grain than grass. Unfortunately, cows aren't designed to eat grain
-and it increases the risk of E-Coli. Because businesses are industrious
+and it increases the risk of E-coli. Because businesses are industrious
 and smart, they've mitigated the risk by building machines that kill the
 harmful E-coli by "cleaning" the meat with Ammonia.
 
