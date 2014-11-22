@@ -1,7 +1,7 @@
 What's the Deal with the New API?
 ---------------------------------
 
-_Sat, 22 Nov 2014 07:00 GMT_
+_Sat, 22 Nov 2014_
 
 Feed the cows grass.
 
