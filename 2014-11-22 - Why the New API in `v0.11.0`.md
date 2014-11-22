@@ -1,6 +1,3 @@
-New API in `v0.11.0`
---------------------
-
 _Sat, 22 Nov 2014 07:00 GMT_
 
 Feed the cows grass.
