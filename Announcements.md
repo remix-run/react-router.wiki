@@ -31,6 +31,9 @@ usually "MOAR API", or in other words, "build an ammonia machine". For
 example, `Router.renderRoutesToString` for server side rendering and the
 `getAsyncProps` branch we worked on and spent months discussing the API.
 
+We know that problem solving is better than scenario solving, but problem
+elimination is even better.
+
 One morning while I was pondering the router I had the epiphany that
 nearly all of the current issues and proposed API were all because the
 router was creating your views, not you. I felt kind of silly because
