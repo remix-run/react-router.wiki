@@ -72,7 +72,7 @@ Router.run(routes, Router.HistoryLocation, function (Handler, state) {
   var promises = state.matches.filter(function (match) {
     return match.route.handler.fetchData;
   }).reduce(function (promises, match) {
-    promises[match.route.name] = match.route.handler.fetchData(state.activeParams)
+    promises[match.route.name] = match.route.handler.fetchData(state.params)
     return promises;
   }, {});
 
