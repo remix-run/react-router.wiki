@@ -112,8 +112,18 @@ it('renders stuff', function() {
 });
 ```
 
+While we were on this kick of handing the creation of views back to you,
+we also quit passing props through your app behind your back. While some
+general cases may now require a bit more code, we think its a good balance
+between knowing what is going on by looking at the code, and what you have
+to type to make things work.
+
 We hope you love the new API as much as we do. If you run into problems
 as you try to upgrade, please open issues so we can document them in the
 upgrade guide.
+
+Speaking of the upgrade guide, please read it before upgrading :)
+
+https://github.com/rackt/react-router/blob/master/UPGRADE_GUIDE.md#route-addhandlerkey-prop
 
 Thanks for using React Router and enjoy the grass :D
