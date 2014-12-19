@@ -124,7 +124,7 @@ upgrade guide.
 
 Speaking of the upgrade guide, please read it before upgrading :)
 
-https://github.com/rackt/react-router/blob/master/UPGRADE_GUIDE.md#route-addhandlerkey-prop
+https://github.com/rackt/react-router/blob/master/UPGRADE_GUIDE.md#010x---011x
 
 Thanks for using React Router and enjoy the grass :seedling::cow2:
 
